@@ -4,10 +4,42 @@
 body.intro-running{overflow:hidden}
 .hido-intro{position:fixed;inset:0;z-index:1000;background:radial-gradient(ellipse at 50% 56%,#f3f9d6 0%,#d9eddf 52%,#b4d3be 100%);display:grid;place-items:center;overflow:hidden;outline:0;animation:intro-appear .18s ease-out}
 .hido-intro-content{width:min(94vw,620px);height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:max(18px,env(safe-area-inset-top)) 12px max(18px,env(safe-area-inset-bottom));gap:7px}
-.hido-intro-sprite{width:min(86vw,400px,65vh);aspect-ratio:336/384;flex-shrink:0;background-image:url(assets/hido-hide-sprites.png);background-size:400% 400%;background-position:0 0;background-repeat:no-repeat;filter:drop-shadow(0 12px 11px #123b3419)}
+.hido-intro-sprite{width:min(86vw,400px,65vh);aspect-ratio:336/384;flex-shrink:0;background:none;filter:drop-shadow(0 12px 11px #123b3419)}
 .hido-intro-message{display:grid;place-items:center;text-align:center;min-height:3em;color:#173b33;font-size:clamp(1.2rem,4.5vw,1.8rem);font-weight:800;line-height:1.05;letter-spacing:-.03em}
 .hido-intro.intro-ready .hido-intro-message{width:100%;font-size:clamp(2.05rem,7.5vw,4rem);font-weight:950;letter-spacing:-.045em;color:#123b34;animation:ready-pop .35s cubic-bezier(.2,.8,.3,1.3) both}
-.hido-intro-sprite.intro-fallback{background-image:url(assets/hido.webp);background-size:contain;background-position:center}
+
 @keyframes intro-appear{from{opacity:0}to{opacity:1}}
 @keyframes ready-pop{from{opacity:0;transform:scale(.73)}to{opacity:1;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.hido-intro,.hido-intro.intro-ready .hido-intro-message{animation:none}}
+
+/* V1.2 — one ordered search column on every screen. */
+.game-shell{max-width:680px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:14px}
+.game-shell .timer-card{min-width:0}
+.timer-team{margin-top:9px}
+.countdown-section{display:grid;gap:6px}
+.sound-row{display:flex;justify-content:flex-end}
+.sound-toggle{min-height:35px;padding:5px 12px;background:transparent;color:var(--muted);font-size:.8rem;font-weight:700;border-radius:12px}
+.sound-toggle:hover{background:#e5efe3}
+.game-shell .clue-panel{min-width:0}
+#challenge-wrap:not(:empty){margin-bottom:14px}
+.log-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:15px}
+.log-buttons button{min-width:0;padding:10px 8px;font-size:.9rem;gap:6px;flex-wrap:wrap}
+.log-count{font-size:.74rem;color:var(--green);background:#e7efe3;border-radius:99px;padding:2px 7px}
+.task-status.done{color:#27704f}.task-status.pending{color:#a46518}
+.finish-controls{display:grid;gap:9px}
+.finish-controls .gps-status{min-height:0}
+.finish-controls .gps-status[hidden]{display:none}
+.dialog{max-height:calc(100dvh - 40px);overflow:auto}
+.log-list{max-height:57dvh;overflow:auto;overscroll-behavior:contain}
+.log-list h3{font-size:1rem;margin:3px 0}
+footer{line-height:1.65}
+body.intro-running>header,body.intro-running>main,body.intro-running>nav,body.intro-running>footer{filter:blur(2px);opacity:.3;transition:opacity .25s ease,filter .25s ease}
+.hido-intro{background:radial-gradient(ellipse at 50% 50%,#f8fbe7d9 0%,#dcecdfc9 57%,#c6dcd2b0 100%);backdrop-filter:blur(3px)}
+.hido-intro-sprite{position:relative;overflow:hidden;background:none;filter:none;width:min(91vw,450px,66vh);aspect-ratio:336/384}
+.hido-atlas{position:absolute;top:0;left:0;width:400%;height:400%;max-width:none;display:block;transform:translate(0,0);pointer-events:none;user-select:none}
+.hido-intro-message{padding:0 7px;text-shadow:0 1px 2px #ffffffa0}
+.intro-actions{display:grid;gap:8px;width:min(100%,350px)}
+.intro-actions .outline{background:#ffffffe0}
+@media(max-width:720px){.game-shell{gap:12px}.sound-row{margin-bottom:-3px}.game-shell .timer-card{padding:17px}.game-shell .timer{margin-top:8px}.game-shell .clue-panel{padding:14px}.game-shell .clue-panel .section-head{margin-bottom:12px}.game-shell .clues{gap:7px}.game-shell .clue{min-height:102px}}
+
+@media(prefers-reduced-motion:reduce){body.intro-running>header,body.intro-running>main,body.intro-running>nav,body.intro-running>footer{transition:none}}
