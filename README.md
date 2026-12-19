@@ -23,3 +23,6 @@ Teszt: node tests/game.test.cjs
 A GPS-pozíciót nem tárolja, a fotókat nem tölti fel az alkalmazás. A játékmenetet és az eredményeket a böngésző helyi tárolójában tartja.
 
 A karakter és a grafikai elemek a Hido projekthez készültek. A repository közzététele önmagában nem ad felhasználási engedélyt.
+
+## V1.1
+Hido az eredeti 16 képkockával beugrik a bokorba és OK-jelet mutat. A játék kezdete előtt megjelenik az INDULHAT A JÁTÉK! felirat; az animáció egyáltalán nem számít bele a játékidőbe. A gyors próba és az éles mód ugyanazt a nyitányt használja.
