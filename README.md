@@ -1,6 +1,6 @@
 # Hido · SawyerGames
 
-Valós idejű GPS-alapú, városi bújócska Taipei területén. Mobilra optimalizált PWA, fejlesztői próba (V1.2).
+Valós idejű GPS-alapú, városi bújócska Taipei területén. Mobilra optimalizált PWA, fejlesztői próba (V1.3).
 
 ## GitHub Pages
 A repository gyökérmappájában található az index.html. A Settings → Pages → Build and deployment → Deploy from a branch beállításnál válasszuk a main ágat és a / (root) mappát. A Pages közzététel után a Settings → Pages oldalon látható az alkalmazás címe.
@@ -37,3 +37,8 @@ Hido az eredeti 16 képkockával beugrik a bokorba és OK-jelet mutat. A játék
 - Nyomok és kihívások külön megnyitható, helyben tárolt naplói, teljesítési időkkel. Régebbi mentésekben a korábbi teljesített kihívásoknak csak a száma volt meg.
 - A keresőképernyő egymás alá rendezi a stoppert és a csapatot, a két visszaszámlálót, a segítségpanelt (aktív kihívással, ha van), a két naplógombot, majd a megtalálás/megszakítás gombjait. Lábléc: A game by Zsolnai Tamás.
 - Frissítés: a kibontott ZIP tartalmát a SawyerGames/hido tároló gyökérmappájába töltsd fel, a meglévő azonos nevű fájlokat cserélve. GitHub Pages közzététel után nyisd meg újra a játékot. A helyi mentés megmarad; az animációt új játék indításával teszteld.
+
+## V1.3 (2026-12-19)
+- Az eredeti 16 rajz vízszintesen Hido fejéhez igazított képkockákon marad. A böngésző képernyőfrissítéséhez időzített vászonanimáció, folytonos elrugaszkodás külön karakterréteggel, finom nyújtás és összenyomódás a pózoknál, fix helyű zárófelirat. Az elmosódott, duplázott köztes képeket elkerülő megoldás; nem teljesen új kézzel rajzolt képkockasor.
+- A Megszerzett nyomok és Eddigi kihívások kattintható számlálókártya a két időzítő alatt. A felugró naplók függőlegesen görgethetők, látható görgetősáv nélkül.
+- Frissített service worker és erőforrás-verziók. A játék szabályai nem változtak.
